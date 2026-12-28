@@ -8,6 +8,8 @@ Most of what I build is the plumbing behind marketing. Intake forms turn into br
 
 **[Halden GTM Desk](https://github.com/kylewhatnall/halden-gtm-desk)** ([live demo](https://halden-gtm-desk.onrender.com)). An agent that takes a feature request to a launch brief and a set of marketing bets. It looks up what was tried before, grades its own drafts, fixes what fails, and stops to ask a person when a fact is missing. You can [step through its real runs](https://halden-gtm-desk.onrender.com/runs), including the ones that went wrong. Invented company, invented data, from scratch.
 
+**[Marketing Desk](https://github.com/kylewhatnall/marketing-desk)**. A Claude skill for the small requests a marketing team gets all day. It drafts the ones it should, in your voice, and hands the rest to the right person. The [first test](https://github.com/kylewhatnall/marketing-desk/blob/main/evals/request-desk/RESULTS.md) is in the repo, with the miss and what it doesn't show.
+
 More at [kylewhatnall.com](https://kylewhatnall.com).
 
 ## How I work
