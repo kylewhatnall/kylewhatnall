@@ -6,7 +6,7 @@ Most of what I build is the plumbing behind marketing. Intake forms turn into br
 
 ## Builds
 
-**[Halden GTM Desk](https://github.com/kylewhatnall/halden-gtm-desk)** ([live demo](https://halden-gtm-desk.onrender.com)). The loop I ran as a PMM. A feature intake becomes a structured GTM brief, the brief becomes scored marketing bets, and approved bets land in a campaign queue. The hosted copy replays prepared examples, and the code runs live with your own key. FastAPI, skill files as markdown, tests and a rubric. Invented company, invented data, from scratch.
+**[Halden GTM Desk](https://github.com/kylewhatnall/halden-gtm-desk)** ([live demo](https://halden-gtm-desk.onrender.com)). An agent that takes a feature request to a launch brief and a set of marketing bets. It looks up what was tried before, grades its own drafts, fixes what fails, and stops to ask a person when a fact is missing. You can [step through its real runs](https://halden-gtm-desk.onrender.com/runs), including the ones that went wrong. Invented company, invented data, from scratch.
 
 More at [kylewhatnall.com](https://kylewhatnall.com).
 
