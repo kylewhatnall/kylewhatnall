@@ -2,13 +2,13 @@
 
 I'm a marketer who builds AI agents. I'm a Forward Deployed Marketer at Minerva, an AI platform for consumer marketing teams. Before that I led product marketing at CourtReserve, helped scale a sports brand from employee seven to nine figure revenue, did sports PR at an agency, and went through an AI workflow program. I also played professional pickleball on the PPA Tour and captained a Major League Pickleball team, which is where I learned to ship under a deadline that doesn't move.
 
-Most of what I build is the plumbing behind marketing. Intake forms turn into briefs, briefs turn into scored experiments, and the prompts live in version control so the output can be improved like code.
+Most of what I build is the plumbing behind marketing. Requests turn into briefs, briefs turn into tests with a target, and the instructions live in version control so they can be improved like code.
 
 ## Builds
 
-**[Halden GTM Desk](https://github.com/kylewhatnall/halden-gtm-desk)** ([live demo](https://halden-gtm-desk.onrender.com)). An agent that takes a feature request to a launch brief and a set of marketing bets. It looks up what was tried before, grades its own drafts, fixes what fails, and stops to ask a person when a fact is missing. You can [step through its real runs](https://halden-gtm-desk.onrender.com/runs), including the ones that went wrong. Invented company, invented data, from scratch.
+**[Halden GTM Desk](https://github.com/kylewhatnall/halden-gtm-desk)** ([watch a run](https://halden-gtm-desk.onrender.com)). An agent that turns a feature request into a launch brief and a set of marketing bets. It reads what was tried before, checks its own work, asks when a fact is missing, and stops for a person at the end. You can step through all 12 of its test runs. The company is invented.
 
-**[Marketing Desk](https://github.com/kylewhatnall/marketing-desk)**. A Claude skill for the small requests a marketing team gets all day. It drafts the ones it should, in your voice, and hands the rest to the right person. The [first test](https://github.com/kylewhatnall/marketing-desk/blob/main/evals/request-desk/RESULTS.md) is in the repo, with the miss and what it doesn't show.
+**[Marketing Desk](https://github.com/kylewhatnall/marketing-desk)**. Three Claude skills for the small requests a marketing team gets all day. They draft the safe ones in your voice and send the rest to the person who should decide. The [test results](https://github.com/kylewhatnall/marketing-desk/blob/main/evals/request-desk/RESULTS.md) compare it with plain Claude, misses included.
 
 More at [kylewhatnall.com](https://kylewhatnall.com).
 
